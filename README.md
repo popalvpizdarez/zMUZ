@@ -5,9 +5,27 @@
 **macOS может заблокировать первый запуск · macOS may block first launch**  
 [Установка и предупреждения Apple · Installation and Apple alerts (PDF)](zMUZ-Install.pdf)
 
-![zMUZ · Демо / Demo](screen.png)
+![zMUZ + Apple Music MiniPlayer](setup.png)
+
+*Пример расположения окон · Demo layout · [Apple Music](https://support.apple.com/ru-ru/guide/music/mus71d7dcfce/mac)*
+
+[Разрешения macOS · macOS permissions (PDF)](zMUZ-Permissions.pdf)
 
 ## Волна трека для «Музыки»
+
+Включите в «Музыке» локальный трек без DRM. В примере курсор стоит на 1:29. Волна и BPM демонстрационные.
+
+### Разрешения macOS
+
+Откройте «Системные настройки» → «Конфиденциальность и безопасность». Запустите нужную функцию и подтвердите запрос macOS. Выдавайте доступ только для тех функций, которыми пользуетесь.
+
+- **Автоматизация → Музыка.** Разрешите zMUZ управлять «Музыкой», чтобы получать название трека, путь к файлу и позицию воспроизведения. Этот же доступ нужен для паузы, перемотки и повтора участка.
+
+- **Доступ к аудиофайлу.** Для построения волны нужен локальный файл без DRM. Если «Музыка» не передала путь, откройте «…» → «Выбрать локальный файл…». Если macOS запросит доступ к папке, разрешите только нужную папку в разделе «Файлы и папки».
+
+- **Универсальный доступ.** Нужен только для привязки окна «Музыки» к панели zMUZ. Без него окна можно перемещать отдельно. Для анализа файла не требуются микрофон или запись экрана и системного звука.
+
+Если вы уже отказали, откройте соответствующий раздел и включите приложение. В «Автоматизации» раскройте его и отметьте нужный плеер. Если записи ещё нет, повторите действие в приложении. При запросе macOS перезапустите его.
 
 ### Установка на Mac
 
@@ -43,13 +61,26 @@
 **Возможности**  
 Поставьте метку сочетанием ⌘D. Для повтора участка дважды щёлкните с зажатой ⌘. В меню «…» можно установить модуль удаления вокала. Для загрузки нужны интернет и 6 ГБ свободного места.
 
-**Требования и разрешения**  
-Apple silicon · macOS 14.0+  /  Разрешите автоматизацию «Музыки». Для анализа нужен доступный локальный файл без DRM. Для привязки окон нужен «Универсальный доступ». Обработка аудио выполняется на Mac.
+**Требования.** Mac с чипом Apple и macOS 14.0 или новее. Анализ аудио выполняется на Mac.
 
 **Статистика и поддержка**  
 С вашего согласия приложение отправит на kostudio.art название и случайный номер первого запуска. Счётчик хранит название и хеш номера. Отказ не влияет на функции. Крестик закрывает Donate до перезапуска. Откройте или скопируйте адрес, чтобы отключить напоминание. Donate останется в меню.
 
 ## Waveform companion for Music
+
+Play a local DRM-free track in Music. The playhead is at 1:29. The waveform and BPM are illustrative.
+
+### macOS permissions
+
+Open System Settings → Privacy & Security. Use the feature to trigger its macOS prompt. Allow only the permissions for features you use.
+
+- **Automation → Music.** Allow zMUZ to control Music to read the track title, file location and playback position. Pause, seeking and loops use the same permission.
+
+- **Audio file access.** The waveform requires a local file without DRM. If Music cannot supply a path, open the “…” menu and choose a local file. If macOS prompts for folder access, allow only the relevant folder under Files & Folders.
+
+- **Accessibility.** Only needed to move the Music window together with zMUZ. Otherwise you can move each window separately. File analysis does not require microphone, screen or system audio recording access.
+
+If you previously declined, enable the app in the relevant section. Under Automation, expand the app and enable the player. If it is missing, use the feature again. Relaunch the app if macOS asks.
 
 ### Install on Mac
 
@@ -85,8 +116,7 @@ Play a local track in Music to see its waveform, playhead and beat grid. Press �
 **Features**  
 Press ⌘D to add a cue. Command-double-click to loop a section. The optional vocal separation module is in the “…” menu. Its installer needs internet access and 6 GB of free space.
 
-**Requirements and permissions**  
-Apple silicon · macOS 14.0+  /  Allow Automation for Music. Analysis requires a readable local file without DRM. Linking windows requires Accessibility access. Audio processing runs on your Mac.
+**Requirements.** Apple silicon Mac with macOS 14.0 or later. Audio analysis runs on your Mac.
 
 **Statistics and support**  
 With consent, the app sends its name and a random first-launch ID to kostudio.art. The counter stores the name and a hash of the ID. Declining has no effect on features. Close Donate until next launch or open or copy a wallet address to stop reminders. Donate stays in the app menu.
