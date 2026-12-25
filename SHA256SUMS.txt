@@ -1,0 +1,1 @@
+deb6ae562b1155c083a1bd34b6b92a25e8d4916e8e70c7843dea6fa07f96c100  zMUZ-0.3.0-macOS-arm64.dmg
